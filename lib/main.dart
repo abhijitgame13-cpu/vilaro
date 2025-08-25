@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MediaGrowerApp());
+  runApp(const VilaroApp());
 }
 
-class MediaGrowerApp extends StatelessWidget {
-  const MediaGrowerApp({super.key});
+class VilaroApp extends StatelessWidget {
+  const VilaroApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'MediaGrower',
+      title: 'Vilaro',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(primarySwatch: Colors.deepPurple, useMaterial3: true),
+      theme: ThemeData(primarySwatch: Colors.teal, useMaterial3: true),
       home: const HomeScreen(),
     );
   }
@@ -24,10 +24,10 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('MediaGrower'), centerTitle: true),
+      appBar: AppBar(title: const Text('Vilaro'), centerTitle: true),
       body: const Center(
         child: Text(
-          '🚀 Welcome to MediaGrower!\nYour new Flutter app is ready.',
+          '✨ Welcome to Vilaro!\nYour new Flutter app is ready.',
           textAlign: TextAlign.center,
           style: TextStyle(fontSize: 20),
         ),
